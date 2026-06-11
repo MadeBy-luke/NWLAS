@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APP Management</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-live="polite" aria-label="Memuat aplikasi">
+      <div class="loader__panel">
+        <div class="loader__mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <p class="loader__eyebrow">APP Management</p>
+        <h1>Menyiapkan dashboard</h1>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress__bar" id="progressBar"></div>
+        </div>
+        <div class="loader__meta">
+          <span id="loadingText">Memuat data...</span>
+          <strong id="progressValue">0%</strong>
+        </div>
+      </div>
+    </div>
+
+    <main class="app" id="app" aria-hidden="true">
+      <section class="dashboard">
+        <div>
+          <p class="dashboard__eyebrow">Dashboard</p>
+          <h2>APP Management siap digunakan</h2>
+          <p>Loading screen selesai dan konten utama sudah tampil.</p>
+        </div>
+        <button type="button" id="reloadButton">Lihat animasi lagi</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
